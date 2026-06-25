@@ -2,6 +2,9 @@
 
 Static portfolio website for Saravanan S.
 
+- Live URL: https://saro0923.github.io/Portfolio/
+
+
 ## Included Details
 
 - Resume: `assets/resume.pdf`
