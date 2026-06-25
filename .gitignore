@@ -1,0 +1,15 @@
+# Antigravity & Agent Files
+.agents/
+.tempmediaStorage/
+scratch/
+*.resolved
+*.resolved.0
+task.md
+implementation_plan.md
+walkthrough.md
+parse_output.txt
+majd_full.html
+majd_parsed.txt
+fetch_full.py
+parse_full.py
+scratch_parse.py
